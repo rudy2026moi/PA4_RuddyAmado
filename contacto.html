@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta content="Café Aroma: café de especialidad, bebidas y postres artesanales en un ambiente acogedor." name="description"/>
+    <title>
+      Contacto | Café Aroma
+    </title>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+    <link href="css/style.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">
+      Saltar al contenido
+    </a>
+    <nav class="navbar navbar-expand-lg navbar-dark cafe-nav sticky-top">
+      <div class="container">
+        <a class="navbar-brand brand" href="index.html">
+          <span class="brand-mark">
+            <i class="bi bi-cup-hot-fill">
+            </i>
+          </span>
+          <span>
+            Café Aroma
+            <small>
+              Sabores que inspiran
+            </small>
+          </span>
+        </a>
+        <button aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú" class="navbar-toggler" data-bs-target="#mainNav" data-bs-toggle="collapse" type="button">
+          <span class="navbar-toggler-icon">
+          </span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">
+                Inicio
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="nosotros.html">
+                Nosotros
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="productos.html">
+                Productos
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">
+                Contacto
+              </a>
+            </li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-gold btn-sm px-3" href="contacto.html#formulario">
+                Visítanos
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main id="contenido">
+      <section class="page-hero page-hero-contact">
+        <div class="container">
+          <span class="eyebrow">
+            ESTAMOS PARA TI
+          </span>
+          <h1>
+            Hablemos de
+            <em>
+              café.
+            </em>
+          </h1>
+          <p>
+            Déjanos un mensaje o ven a visitarnos.
+          </p>
+        </div>
+      </section>
+      <section class="section-space">
+        <div class="container">
+          <div class="row g-5">
+            <div class="col-lg-7" id="formulario">
+              <span class="eyebrow text-brown">
+                ESCRÍBENOS
+              </span>
+              <h2 class="section-title">
+                Envíanos un mensaje
+              </h2>
+              <p class="lead-copy">
+                Completa el formulario y nos pondremos en contacto contigo.
+              </p>
+              <form class="contact-form" id="contactForm" novalidate="">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="nombre">
+                      Nombre completo
+                    </label>
+                    <input class="form-control" id="nombre" minlength="3" name="nombre" placeholder="Tu nombre" required="" type="text"/>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="correo">
+                      Correo electrónico
+                    </label>
+                    <input class="form-control" id="correo" name="correo" placeholder="nombre@correo.com" required="" type="email"/>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="telefono">
+                      Teléfono (opcional)
+                    </label>
+                    <input class="form-control" id="telefono" name="telefono" placeholder="987 654 321" type="tel"/>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="motivo">
+                      Motivo de consulta
+                    </label>
+                    <select class="form-select" id="motivo" name="motivo" required="">
+                      <option value="">
+                        Selecciona una opción
+                      </option>
+                      <option>
+                        Consulta sobre el menú
+                      </option>
+                      <option>
+                        Eventos y reservas
+                      </option>
+                      <option>
+                        Comentarios o sugerencias
+                      </option>
+                      <option>
+                        Otro
+                      </option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="mensaje">
+                      Mensaje
+                    </label>
+                    <textarea class="form-control" id="mensaje" minlength="10" name="mensaje" placeholder="Escribe tu mensaje..." required="" rows="5"></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-brown" type="submit">
+                      Enviar mensaje
+                      <i class="bi bi-send ms-2">
+                      </i>
+                    </button>
+                    <p class="form-note mt-3 mb-0">
+                      También puedes comunicarte con nosotros por teléfono o visitarnos en el local.
+                    </p>
+                    <div aria-live="polite" class="mt-3" id="formFeedback">
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+            <div class="col-lg-5">
+              <div class="contact-panel">
+                <h2>
+                  Visítanos
+                </h2>
+                <p>
+                  <i class="bi bi-geo-alt">
+                  </i>
+                  <span>
+                    <strong>
+                      Dónde encontrarnos
+                    </strong>
+                    <br/>
+                    Zona del Parque Kennedy, Miraflores, Lima, Perú.
+                  </span>
+                </p>
+                <p>
+                  <i class="bi bi-clock">
+                  </i>
+                  <span>
+                    <strong>
+                      Horario de atención
+                    </strong>
+                    <br/>
+                    Lunes a viernes: 7:00 a. m. – 9:00 p. m.
+                    <br/>
+                    Sábados y domingos: 8:00 a. m. – 10:00 p. m.
+                  </span>
+                </p>
+                <p>
+                  <i class="bi bi-telephone">
+                  </i>
+                  <span>
+                    <strong>
+                      Teléfono
+                    </strong>
+                    <br/>
+                    +51 987 654 321
+                  </span>
+                </p>
+                <div class="table-responsive">
+                  <table class="table hours-table">
+                    <caption class="caption-top">
+                      Horario semanal
+                    </caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">
+                          Día
+                        </th>
+                        <th scope="col">
+                          Atención
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>
+                          Lunes – Viernes
+                        </td>
+                        <td>
+                          7:00 – 21:00
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>
+                          Sábado
+                        </td>
+                        <td>
+                          8:00 – 22:00
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>
+                          Domingo
+                        </td>
+                        <td>
+                          8:00 – 22:00
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="map-wrap mt-4">
+                <iframe allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Parque+Kennedy,+Miraflores,+Lima,+Peru&amp;output=embed" title="Mapa referencial de Parque Kennedy, Miraflores">
+                </iframe>
+              </div>
+              <p class="video-caption">
+                Estamos en una zona céntrica de Miraflores, cerca del Parque Kennedy.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container py-5">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <a class="navbar-brand brand mb-3 d-inline-flex" href="index.html">
+              <span class="brand-mark">
+                <i class="bi bi-cup-hot-fill">
+                </i>
+              </span>
+              <span>
+                Café Aroma
+                <small>
+                  Sabores que inspiran
+                </small>
+              </span>
+            </a>
+            <p class="footer-muted">
+              Un espacio para disfrutar buen café, postres artesanales y buenos momentos.
+            </p>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h3 class="footer-title">
+              Explora
+            </h3>
+            <ul class="footer-links">
+              <li>
+                <a href="index.html">
+                  Inicio
+                </a>
+              </li>
+              <li>
+                <a href="nosotros.html">
+                  Nosotros
+                </a>
+              </li>
+              <li>
+                <a href="productos.html">
+                  Productos
+                </a>
+              </li>
+              <li>
+                <a href="contacto.html">
+                  Contacto
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h3 class="footer-title">
+              Contacto
+            </h3>
+            <p class="footer-muted mb-2">
+              <i class="bi bi-geo-alt me-2">
+              </i>
+              Miraflores, Lima, Perú
+            </p>
+            <p class="footer-muted mb-2">
+              <i class="bi bi-telephone me-2">
+              </i>
+              +51 987 654 321
+            </p>
+            <p class="footer-muted">
+              <i class="bi bi-envelope me-2">
+              </i>
+              hola@cafearoma.com
+            </p>
+          </div>
+          <div class="col-lg-3">
+            <h3 class="footer-title">
+              Síguenos
+            </h3>
+            <div class="social-links">
+              <a aria-label="Instagram" href="https://www.instagram.com/">
+                <i class="bi bi-instagram">
+                </i>
+              </a>
+              <a aria-label="Facebook" href="https://www.facebook.com/">
+                <i class="bi bi-facebook">
+                </i>
+              </a>
+              <a aria-label="YouTube" href="https://www.youtube.com/">
+                <i class="bi bi-youtube">
+                </i>
+              </a>
+            </div>
+            <p class="footer-muted mt-3">
+              Lun–Vie: 7:00 a. m. – 9:00 p. m.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+          <span>
+            ©
+            <span class="current-year">
+              2026
+            </span>
+            Café Aroma. Todos los derechos reservados.
+          </span>
+        </div>
+      </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js">
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js">
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+    <script src="js/main.js">
+    </script>
+  </body>
+</html>
